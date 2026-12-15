@@ -1,8 +1,8 @@
 name: Daily Livehouse Notifier
 on:
   schedule:
-    # GitHubの遅延を見越して、日本時間 06:00 (UTC 21:00) に登録（数時間遅れて9時頃に届くことを想定）
-    - cron: '0 21 * * *'
+    # 混雑する毎正時(00分)を避け、早朝 日本時間 03:37 (UTC 18:37) に登録
+    - cron: '37 18 * * *'
   workflow_dispatch: # GitHubの画面から手動実行も可能にする設定
 permissions:
   contents: write  # docs/index.html をコミット・プッシュするために必要
@@ -32,6 +32,8 @@ jobs:
         DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
       run: python main.py
     - name: Commit and push updated HTML
+      env:
+        TZ: "Asia/Tokyo"
       run: |
         git config user.name "github-actions[bot]"
         git config user.email "github-actions[bot]@users.noreply.github.com"
