@@ -31,19 +31,23 @@ TARGETS = {
     "FEVER": "https://www.fever-popo.com/",
     "BASEMENTBAR": "https://toos.co.jp/basementbar/",
     "SHELTER": "https://www.loft-prj.co.jp/schedule/shelter/",
+    "LIVE HAUS": "https://livehaus.jp/schedule/",
+    "Flowers Loft": "https://www.loft-prj.co.jp/flowersloft/schedule/",
     "Nine Spices": "https://9spices.rinky.info/schedule/",
     "吉祥寺WARP": "http://warp.rinky.info/schedules",
     "渋谷クラブクアトロ": "https://www.club-quattro.com/shibuya/",
     "恵比寿リキッドルーム": "https://www.liquidroom.net/schedule",
     "新宿Marble": "https://shinjuku-marble.com/schedule/",
+    "新宿LOFT": "https://www.loft-prj.co.jp/loft/schedule/",
 }
 
 # Area Categories
 VENUE_CATEGORIES = {
     "ERA": "下北沢", "Three": "下北沢", "近松": "下北沢", "近道": "下北沢", 
     "mona records": "下北沢", "FEVER": "下北沢", "BASEMENTBAR": "下北沢", "SHELTER": "下北沢",
+    "LIVE HAUS": "下北沢", "Flowers Loft": "下北沢",
     "WWW/X": "渋谷", "O-Crest": "渋谷", "TOKIO TOKYO": "渋谷", "渋谷クラブクアトロ": "渋谷",
-    "Nine Spices": "新宿", "新宿Marble": "新宿",
+    "Nine Spices": "新宿", "新宿Marble": "新宿", "新宿LOFT": "新宿",
 }
 
 CATEGORY_ORDER = ["下北沢", "渋谷", "新宿", "その他"]
